@@ -26,8 +26,8 @@ Built and compared three ways on a public dataset of about 44,000 real fashion p
 ## Success metrics
 | Metric | Target | How measured |
 |---|---|---|
-| Category accuracy | ≥ 90% | Held-out test set (P4-06) |
-| Colour accuracy | ≥ 80% | Held-out test set (P4-06) |
+| Category accuracy | ≥ 90% | Held-out test set (P4-06). Category = the 70 article types with ≥ 50 products, rest "Other" (PM, Nov 28) |
+| Colour accuracy | ≥ 80% | Held-out test set (P4-06). Measured on 14 colour families; exact 46-name accuracy also reported (PM, Nov 28) |
 | Speed | < 2 s per image | Timed on the laptop and in the hosted app |
 | Human review | A clear % of products below the confidence threshold, and the accuracy of the rest | P4-07 |
 | Cost per task | €0 (free tier and open models) | No card on any service; cost per 1,000 products estimated for each approach |

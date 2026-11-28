@@ -39,7 +39,7 @@ Checked Nov 28, 2026 (P4-02).
 - **Indian-market catalogue from 2007–2019:** Kurtas, Sarees and other ethnic wear are common; Western shops will see a different mix.
 - **No people in photos:** the tool won't be tested on lifestyle or model shots.
 
-## Open decisions for the PM (affect the success metrics)
-1. **What "category" means for the ≥ 90% target:** `articleType` (143 classes, very fine) vs `subCategory` (45) vs `articleType` limited to the 70 types with ≥ 50 products, the rest as "Other".
-2. **Colour:** measure the exact 46 names, or group them into about 12 colour families (e.g. Blue = Blue, Navy Blue, Turquoise Blue, Teal) for the ≥ 80% target, and report both.
-3. **Season:** keep as a tag, or drop it as not visible in photos.
+## Decisions (PM, Nov 28, 2026)
+1. **Category** for the ≥ 90% target = `articleType` for the **70 types with ≥ 50 products** (97.5% of products); the rest become "Other" (71 classes in all).
+2. **Colour** for the ≥ 80% target = **14 colour families** (Black, White, Grey, Blue, Green, Red, Pink, Purple, Yellow, Orange, Brown, Beige, Metallic, Multi); exact-name accuracy (46 names) is reported too. Mapping in `app/labels.py`.
+3. **Season is kept** as a predicted tag and reported honestly, even though it is mostly not visible in a photo.
