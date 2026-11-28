@@ -1,0 +1,44 @@
+{
+ "category": {
+  "n": 6644,
+  "accuracy": 0.593,
+  "balanced_accuracy": 0.5384,
+  "majority_baseline": 0.1595,
+  "bar": 0.9
+ },
+ "colour_family": {
+  "n": 6642,
+  "accuracy": 0.5215,
+  "balanced_accuracy": 0.5393,
+  "majority_baseline": 0.2151,
+  "bar": 0.8
+ },
+ "baseColour": {
+  "n": 6642,
+  "accuracy": 0.2681,
+  "balanced_accuracy": 0.3156,
+  "majority_baseline": 0.2115
+ },
+ "gender": {
+  "n": 6644,
+  "accuracy": 0.6174,
+  "balanced_accuracy": 0.5683,
+  "majority_baseline": 0.4998
+ },
+ "usage": {
+  "n": 6601,
+  "accuracy": 0.4986,
+  "balanced_accuracy": 0.5322,
+  "majority_baseline": 0.782
+ },
+ "season": {
+  "n": 6644,
+  "accuracy": 0.1916,
+  "balanced_accuracy": 0.2419,
+  "majority_baseline": 0.4791
+ },
+ "_timing": {
+  "classify_ms_per_image": 0.491,
+  "note": "plus the CLIP image embedding (see scripts/embed.py)"
+ }
+}

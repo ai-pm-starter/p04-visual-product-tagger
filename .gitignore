@@ -6,3 +6,6 @@ __pycache__/
 node_modules/
 data/raw/
 *.ipynb_checkpoints
+
+# Cached model outputs (rebuilt by scripts/embed.py)
+data/cache/
