@@ -1,0 +1,170 @@
+{
+ "ids": [
+  6107,
+  31112,
+  46516,
+  19281,
+  33695,
+  32195,
+  11651,
+  25806,
+  13624,
+  19430
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 4.8,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Tops",
+    "baseColour": "Pink",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 2,
+    "category": "Shorts",
+    "baseColour": "Yellow",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 3,
+    "category": "Watches",
+    "baseColour": "Silver",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 4,
+    "category": "Accessory Gift Set",
+    "baseColour": "Gold",
+    "gender": "Women",
+    "usage": "Party",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 5,
+    "category": "Formal Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Winter",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 6,
+    "category": "Sports Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 7,
+    "category": "Watches",
+    "baseColour": "Silver",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 8,
+    "category": "Wallets",
+    "baseColour": "Brown",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 9,
+    "category": "Shorts",
+    "baseColour": "Maroon",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 10,
+    "category": "Shorts",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   }
+  ]
+ }
+}

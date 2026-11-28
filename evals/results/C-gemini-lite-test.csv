@@ -1,0 +1,201 @@
+id,category_pred,category_conf,baseColour_pred,baseColour_conf,gender_pred,gender_conf,usage_pred,usage_conf,season_pred,season_conf,colour_family_pred,colour_family_conf
+50193,Tshirts,1.0,Black,1.0,Men,1.0,Casual,0.9,Summer,0.9,Black,1.0
+35901,Handbags,1.0,Tan,0.9,Women,1.0,Casual,0.8,Summer,0.8,Brown,0.9
+53269,Shirts,1.0,White,1.0,Men,1.0,Casual,0.9,Summer,0.9,White,1.0
+20412,Wallets,1.0,Grey,0.9,Men,0.9,Casual,0.8,Summer,0.8,Grey,0.9
+25259,Handbags,1.0,Beige,0.9,Women,1.0,Casual,0.8,Summer,0.8,Beige,0.9
+42960,Belts,1.0,Black,1.0,Men,0.9,Formal,0.9,Summer,0.8,Black,1.0
+19920,Backpacks,1.0,Black,1.0,Unisex,0.8,Travel,0.9,Summer,0.8,Black,1.0
+50969,Bra,1.0,Maroon,1.0,Women,1.0,Casual,0.8,Summer,0.8,Red,1.0
+36101,Wallets,1.0,Brown,1.0,Men,0.9,Casual,0.8,Summer,0.8,Brown,1.0
+59659,Sarees,1.0,Purple,0.9,Women,1.0,Ethnic,1.0,Summer,0.8,Purple,0.9
+35894,Tshirts,1.0,Green,1.0,Boys,0.9,Casual,1.0,Summer,0.9,Green,1.0
+47543,Flats,0.95,Beige,0.9,Women,1.0,Casual,1.0,Summer,0.9,Beige,0.9
+57070,Leggings,0.9,Navy Blue,0.95,Women,1.0,Casual,1.0,Summer,0.9,Blue,0.95
+51724,Sunglasses,1.0,Brown,1.0,Women,0.9,Casual,1.0,Summer,1.0,Brown,1.0
+33574,Tshirts,1.0,White,1.0,Men,1.0,Casual,1.0,Summer,0.9,White,1.0
+35928,Wallets,1.0,Tan,0.9,Women,0.8,Casual,1.0,Summer,0.8,Brown,0.9
+2233,Sports Sandals,0.9,Black,1.0,Men,0.9,Sports,1.0,Summer,0.9,Black,1.0
+24522,Kurtis,1.0,Grey,0.9,Women,1.0,Ethnic,1.0,Summer,0.9,Grey,0.9
+55329,Other,0.8,Brown,0.9,Women,0.9,Casual,0.7,Summer,0.7,Brown,0.9
+35418,Formal Shoes,1.0,Black,1.0,Men,1.0,Formal,1.0,Winter,0.8,Black,1.0
+26787,Shirts,1.0,Beige,0.9,Men,1.0,Formal,0.9,Summer,0.8,Beige,0.9
+7569,Tshirts,1.0,Blue,1.0,Men,1.0,Sports,0.9,Summer,0.9,Blue,1.0
+9155,Tops,0.9,Black,1.0,Women,1.0,Casual,0.9,Summer,0.9,Black,1.0
+54942,Tshirts,1.0,Lime Green,1.0,Men,1.0,Casual,0.9,Summer,0.9,Green,1.0
+24641,Cufflinks,0.9,Purple,1.0,Men,0.9,Formal,0.8,Fall,0.6,Purple,1.0
+34729,Duffel Bag,1.0,Navy Blue,1.0,Unisex,0.8,Travel,1.0,Fall,0.7,Blue,1.0
+25440,Sports Shoes,1.0,Green,0.9,Men,0.9,Sports,1.0,Summer,0.8,Green,0.9
+37286,Tshirts,1.0,Brown,1.0,Women,1.0,Casual,0.9,Summer,0.9,Brown,1.0
+15781,Briefs,1.0,Black,1.0,Men,1.0,Home,0.9,Summer,0.9,Black,1.0
+46562,Watches,1.0,Yellow,1.0,Men,0.9,Casual,0.8,Summer,0.7,Yellow,1.0
+6107,Tops,0.95,Pink,0.9,Women,1.0,Casual,0.9,Summer,0.8,Pink,0.9
+31112,Shorts,1.0,Yellow,1.0,Men,0.9,Casual,0.9,Summer,0.9,Yellow,1.0
+46516,Watches,1.0,Silver,1.0,Men,0.9,Casual,0.8,Summer,0.7,Metallic,1.0
+19281,Accessory Gift Set,0.9,Gold,0.9,Women,0.9,Party,0.8,Summer,0.7,Metallic,0.9
+33695,Formal Shoes,1.0,Black,1.0,Men,1.0,Formal,1.0,Winter,0.7,Black,1.0
+32195,Sports Shoes,1.0,Black,0.9,Men,0.9,Sports,1.0,Summer,0.8,Black,0.9
+11651,Watches,1.0,Silver,1.0,Men,0.9,Casual,0.8,Summer,0.7,Metallic,1.0
+25806,Wallets,1.0,Brown,1.0,Men,1.0,Casual,0.9,Summer,0.7,Brown,1.0
+13624,Shorts,1.0,Maroon,1.0,Men,1.0,Casual,1.0,Summer,0.9,Red,1.0
+19430,Shorts,1.0,Blue,0.9,Men,1.0,Casual,1.0,Summer,0.9,Blue,0.9
+59826,Shirts,1.0,Blue,1.0,Men,1.0,Casual,0.9,Summer,0.8,Blue,1.0
+26947,Tshirts,1.0,Purple,1.0,Women,1.0,Casual,1.0,Summer,0.9,Purple,1.0
+54000,Handbags,1.0,Beige,0.9,Women,1.0,Casual,0.9,Summer,0.8,Beige,0.9
+42228,Tops,0.9,Green,0.9,Women,1.0,Casual,0.9,Summer,0.9,Green,0.9
+54694,Kurtis,0.9,Purple,1.0,Women,1.0,Ethnic,1.0,Summer,0.8,Purple,1.0
+51541,Watches,1.0,Beige,0.9,Women,0.9,Formal,0.8,Summer,0.7,Beige,0.9
+13541,Sandals,1.0,Purple,1.0,Women,1.0,Casual,1.0,Summer,1.0,Purple,1.0
+4678,Backpacks,1.0,Black,1.0,Unisex,0.9,Travel,0.9,Summer,0.7,Black,1.0
+59231,Watches,1.0,Brown,1.0,Men,0.9,Formal,0.9,Summer,0.7,Brown,1.0
+29931,Watches,1.0,Silver,1.0,Men,0.9,Formal,0.9,Summer,0.7,Metallic,1.0
+19668,Sweatshirts,1.0,Blue,0.9,Men,1.0,Casual,1.0,Winter,0.9,Blue,0.9
+23291,Watches,1.0,Silver,0.9,Women,0.9,Casual,0.8,Summer,0.7,Metallic,0.9
+51956,Handbags,1.0,Grey,0.9,Women,1.0,Casual,0.9,Summer,0.7,Grey,0.9
+12569,Tshirts,1.0,White,1.0,Men,1.0,Casual,1.0,Summer,0.9,White,1.0
+56869,Sandals,0.9,Black,1.0,Women,0.9,Casual,1.0,Summer,0.9,Black,1.0
+15907,Shirts,1.0,White,1.0,Men,1.0,Formal,0.9,Summer,0.8,White,1.0
+58801,Shirts,1.0,Blue,0.9,Men,1.0,Casual,1.0,Summer,0.8,Blue,0.9
+24639,Casual Shoes,0.9,Black,0.9,Men,1.0,Casual,1.0,Summer,0.8,Black,0.9
+46391,Tshirts,1.0,Black,1.0,Men,1.0,Casual,1.0,Summer,0.9,Black,1.0
+30090,Watches,1.0,Silver,0.9,Women,0.9,Casual,0.8,Summer,0.7,Metallic,0.9
+27629,Shorts,1.0,White,0.9,Men,1.0,Casual,0.9,Summer,0.9,White,0.9
+31435,Trousers,0.9,Black,1.0,Men,1.0,Formal,0.8,Winter,0.7,Black,1.0
+57761,Face Moisturisers,1.0,Beige,0.8,Women,0.7,Casual,0.6,Summer,0.6,Beige,0.8
+42235,Dresses,0.9,Black,1.0,Women,1.0,Casual,0.9,Summer,0.9,Black,1.0
+43630,Tops,0.9,Red,1.0,Women,1.0,Casual,0.9,Summer,1.0,Red,1.0
+49674,Sunglasses,1.0,Black,0.9,Unisex,0.8,Casual,0.9,Summer,1.0,Black,0.9
+6655,Flip Flops,1.0,Black,1.0,Men,0.9,Casual,1.0,Summer,1.0,Black,1.0
+50351,Kurtis,1.0,Beige,0.9,Women,1.0,Ethnic,1.0,Summer,0.9,Beige,0.9
+12441,Wallets,1.0,Brown,1.0,Men,0.9,Casual,0.8,Fall,0.6,Brown,1.0
+6388,Sports Shoes,1.0,Black,1.0,Men,0.9,Sports,1.0,Summer,0.8,Black,1.0
+17844,Sports Shoes,1.0,White,0.9,Men,0.9,Sports,0.9,Summer,0.8,White,0.9
+11151,Other,0.7,Silver,0.9,Women,0.8,Casual,0.6,Summer,0.7,Metallic,0.9
+57524,Formal Shoes,1.0,Black,1.0,Men,0.9,Formal,0.9,Winter,0.7,Black,1.0
+2640,Formal Shoes,1.0,Brown,1.0,Men,0.9,Formal,0.9,Winter,0.7,Brown,1.0
+48243,Tshirts,1.0,Black,1.0,Men,0.9,Casual,0.9,Summer,0.8,Black,1.0
+45921,Watches,1.0,Black,0.9,Men,0.9,Formal,0.8,Summer,0.7,Black,0.9
+1584,Jackets,1.0,White,1.0,Women,0.9,Casual,0.8,Winter,0.9,White,1.0
+58011,Tshirts,1.0,Blue,1.0,Women,0.9,Casual,0.9,Summer,0.9,Blue,1.0
+57528,Formal Shoes,1.0,Black,1.0,Men,0.9,Formal,0.9,Winter,0.7,Black,1.0
+4994,Sports Shoes,1.0,Black,1.0,Men,0.9,Sports,0.9,Summer,0.8,Black,1.0
+52338,Clutches,1.0,Black,1.0,Women,1.0,Party,0.9,Summer,0.8,Black,1.0
+23785,Sunglasses,1.0,Black,1.0,Women,0.9,Casual,0.9,Summer,0.9,Black,1.0
+18001,Capris,1.0,Black,1.0,Women,1.0,Casual,0.9,Summer,0.9,Black,1.0
+25442,Sports Shoes,1.0,Grey,0.9,Men,0.9,Sports,0.9,Summer,0.8,Grey,0.9
+58879,Ties,1.0,Maroon,1.0,Men,1.0,Formal,1.0,Summer,0.8,Red,1.0
+9029,Formal Shoes,1.0,Tan,1.0,Men,1.0,Formal,1.0,Summer,0.8,Brown,1.0
+11095,Tops,0.9,Black,1.0,Women,1.0,Casual,0.9,Winter,0.8,Black,1.0
+7447,Tshirts,1.0,Orange,1.0,Men,1.0,Casual,1.0,Summer,0.9,Orange,1.0
+48258,Tshirts,1.0,Black,1.0,Boys,0.9,Casual,1.0,Summer,0.9,Black,1.0
+46293,Perfume and Body Mist,1.0,White,0.9,Women,0.9,Casual,0.8,Summer,0.8,White,0.9
+43236,Casual Shoes,1.0,Black,0.95,Men,0.9,Casual,0.9,Summer,0.8,Black,0.95
+13167,Sports Shoes,1.0,Black,0.95,Men,0.9,Sports,0.95,Summer,0.8,Black,0.95
+28174,Sunglasses,1.0,Brown,0.9,Unisex,0.8,Casual,0.9,Summer,0.9,Brown,0.9
+39676,Casual Shoes,1.0,White,0.95,Men,0.9,Casual,0.9,Summer,0.8,White,0.95
+56570,Face Moisturisers,0.9,White,0.95,Women,0.7,Casual,0.6,Summer,0.7,White,0.95
+5067,Watches,1.0,Black,0.9,Men,0.9,Casual,0.9,Summer,0.8,Black,0.9
+4628,Sports Sandals,1.0,Brown,0.9,Men,0.9,Sports,0.95,Summer,0.9,Brown,0.9
+51376,Casual Shoes,1.0,White,0.95,Men,0.9,Casual,0.9,Summer,0.8,White,0.95
+19732,Tshirts,0.9,Black,0.95,Men,0.95,Casual,0.9,Summer,0.9,Black,0.95
+50545,Briefs,1.0,Black,0.95,Men,0.95,Casual,0.8,Summer,0.8,Black,0.95
+28367,Sunglasses,1.0,Black,0.9,Men,0.8,Casual,0.9,Summer,0.9,Black,0.9
+8372,Tshirts,1.0,Blue,1.0,Women,0.9,Casual,1.0,Summer,0.9,Blue,1.0
+55080,Foundation and Primer,0.9,Bronze,0.8,Women,0.9,Casual,0.7,Summer,0.6,Metallic,0.8
+34063,Dresses,1.0,Pink,0.9,Girls,0.9,Casual,0.9,Summer,0.9,Pink,0.9
+56348,Watches,1.0,Grey,0.9,Men,0.8,Casual,0.9,Summer,0.8,Grey,0.9
+20348,Kurtis,0.9,Purple,0.9,Women,1.0,Ethnic,1.0,Summer,0.8,Purple,0.9
+31587,Tshirts,1.0,Black,1.0,Men,1.0,Casual,1.0,Summer,0.9,Black,1.0
+23224,Kurtis,0.9,White,0.9,Women,1.0,Ethnic,1.0,Summer,0.8,White,0.9
+55897,Nail Polish,1.0,Rust,0.8,Women,1.0,Casual,0.8,Summer,0.7,Orange,0.8
+18577,Tshirts,1.0,Purple,1.0,Women,1.0,Casual,1.0,Summer,0.9,Purple,1.0
+37209,Jeans,1.0,Blue,0.9,Men,0.9,Casual,0.9,Summer,0.8,Blue,0.9
+19213,Belts,1.0,Black,1.0,Men,0.9,Formal,0.8,Summer,0.7,Black,1.0
+40281,Trousers,1.0,Khaki,0.9,Men,1.0,Formal,0.9,Summer,0.8,Beige,0.9
+47579,Sandals,1.0,Black,1.0,Women,1.0,Casual,0.9,Summer,0.9,Black,1.0
+10147,Formal Shoes,1.0,Black,1.0,Men,1.0,Formal,1.0,Winter,0.7,Black,1.0
+51336,Socks,1.0,Beige,0.9,Men,0.8,Casual,0.8,Winter,0.9,Beige,0.9
+53464,Bra,1.0,Maroon,1.0,Women,1.0,Casual,0.9,Summer,0.8,Red,1.0
+6123,Tshirts,1.0,Black,1.0,Men,1.0,Casual,1.0,Summer,0.9,Black,1.0
+14629,Scarves,1.0,Pink,1.0,Women,1.0,Casual,0.9,Winter,0.8,Pink,1.0
+33360,Formal Shoes,1.0,Black,1.0,Men,1.0,Formal,1.0,Winter,0.7,Black,1.0
+34167,Dresses,0.95,White,0.9,Women,1.0,Casual,0.8,Summer,0.8,White,0.9
+4357,Tshirts,1.0,Green,0.95,Men,1.0,Casual,1.0,Summer,1.0,Green,0.95
+3084,Tshirts,1.0,Red,1.0,Men,1.0,Casual,1.0,Summer,1.0,Red,1.0
+5185,Tshirts,1.0,Black,1.0,Men,1.0,Casual,1.0,Summer,1.0,Black,1.0
+21174,Tops,0.9,Pink,0.85,Women,1.0,Casual,0.9,Summer,0.9,Pink,0.85
+36329,Casual Shoes,0.95,Purple,0.9,Men,0.9,Casual,1.0,Summer,0.8,Purple,0.9
+46647,Perfume and Body Mist,0.95,White,0.8,Women,0.8,Casual,0.7,Summer,0.6,White,0.8
+24302,Casual Shoes,0.95,Blue,0.9,Men,0.9,Casual,1.0,Summer,0.8,Blue,0.9
+43911,Jackets,0.85,White,0.9,Women,1.0,Casual,0.9,Spring,0.7,White,0.9
+24921,Tops,0.9,Black,1.0,Women,1.0,Casual,1.0,Summer,1.0,Black,1.0
+57696,Face Moisturisers,1.0,Beige,0.9,Women,0.8,Casual,0.7,Summer,0.6,Beige,0.9
+2579,Leggings,0.95,Blue,1.0,Women,0.9,Casual,0.8,Summer,0.7,Blue,1.0
+25148,Handbags,1.0,Brown,0.9,Women,0.9,Casual,0.8,Fall,0.7,Brown,0.9
+10743,Flip Flops,1.0,Red,1.0,Men,0.8,Casual,0.9,Summer,0.9,Red,1.0
+10566,Tshirts,1.0,Red,1.0,Men,0.9,Casual,0.9,Summer,0.8,Red,1.0
+8490,Tops,0.9,White,1.0,Women,0.9,Casual,0.8,Summer,0.9,White,1.0
+40988,Tshirts,1.0,Blue,1.0,Men,0.9,Casual,0.9,Summer,0.8,Blue,1.0
+44048,Perfume and Body Mist,1.0,Pink,0.9,Women,0.8,Casual,0.7,Summer,0.6,Pink,0.9
+58324,Flip Flops,1.0,Black,0.9,Men,0.9,Casual,0.9,Summer,0.9,Black,0.9
+18801,Belts,1.0,Brown,1.0,Men,0.9,Formal,0.8,Fall,0.7,Brown,1.0
+42813,Briefs,0.95,Black,0.9,Women,0.9,Casual,0.8,Summer,0.7,Black,0.9
+7070,Tshirts,0.9,Blue,0.9,Men,0.95,Casual,0.9,Summer,0.8,Blue,0.9
+28874,Kurtis,0.9,Blue,0.8,Women,0.95,Ethnic,0.9,Summer,0.8,Blue,0.8
+24426,Sports Shoes,0.95,Blue,0.9,Men,0.9,Sports,0.95,Summer,0.8,Blue,0.9
+40456,Casual Shoes,0.9,Brown,0.95,Men,0.9,Casual,0.9,Fall,0.7,Brown,0.95
+55955,Nail Polish,1.0,Red,0.95,Women,0.9,Casual,0.7,Summer,0.6,Red,0.95
+58260,Handbags,0.9,Blue,0.8,Women,0.9,Casual,0.8,Summer,0.7,Blue,0.8
+58478,Wallets,1.0,Brown,0.95,Men,0.9,Casual,0.8,Summer,0.7,Brown,0.95
+17060,Belts,1.0,Brown,0.9,Women,0.8,Casual,0.8,Summer,0.7,Brown,0.9
+17490,Flip Flops,0.95,Black,0.95,Men,0.9,Casual,0.9,Summer,0.9,Black,0.95
+35186,Backpacks,1.0,Grey,0.9,Unisex,0.9,Travel,0.8,Summer,0.7,Grey,0.9
+13285,Shorts,1.0,Black,1.0,Men,0.9,Casual,0.9,Summer,0.9,Black,1.0
+16358,Shirts,1.0,Grey,0.8,Men,1.0,Formal,0.9,Summer,0.8,Grey,0.8
+49419,Casual Shoes,1.0,Brown,1.0,Men,0.9,Casual,1.0,Summer,0.8,Brown,1.0
+38795,Tshirts,1.0,Black,0.9,Men,1.0,Casual,1.0,Summer,0.9,Black,0.9
+1689,Tshirts,1.0,Navy Blue,0.9,Men,1.0,Casual,1.0,Summer,0.9,Blue,0.9
+3178,Sports Shoes,1.0,White,0.9,Women,0.9,Sports,1.0,Summer,0.8,White,0.9
+28523,Tshirts,1.0,Grey,0.9,Men,1.0,Casual,1.0,Summer,0.9,Grey,0.9
+9595,Shirts,1.0,Black,0.9,Men,1.0,Casual,0.9,Summer,0.8,Black,0.9
+18193,Jeans,1.0,Blue,1.0,Men,1.0,Casual,1.0,Summer,0.8,Blue,1.0
+30730,Night suits,0.95,Purple,0.98,Women,0.9,Home,0.9,Summer,0.8,Purple,0.98
+53997,Handbags,1.0,Black,1.0,Women,0.95,Casual,0.8,Summer,0.7,Black,1.0
+14300,Tshirts,1.0,Multi,0.9,Men,1.0,Casual,1.0,Summer,0.9,Multi,0.9
+28270,Deodorant,0.95,Red,0.9,Men,0.8,Casual,0.7,Summer,0.6,Red,0.9
+34444,Tshirts,1.0,Beige,0.9,Women,1.0,Casual,1.0,Summer,0.9,Beige,0.9
+28412,Sunglasses,1.0,Black,0.95,Unisex,0.8,Casual,0.9,Summer,1.0,Black,0.95
+6482,Tshirts,0.9,Green,1.0,Men,1.0,Casual,1.0,Summer,0.9,Green,1.0
+14912,Tshirts,1.0,Maroon,0.95,Men,1.0,Casual,1.0,Summer,0.9,Red,0.95
+8461,Tops,0.9,Pink,1.0,Women,1.0,Casual,1.0,Summer,0.9,Pink,1.0
+22140,Formal Shoes,1.0,Black,1.0,Men,1.0,Formal,1.0,Summer,0.7,Black,1.0
+48320,Bangle,0.95,Silver,0.9,Women,0.95,Party,0.8,Summer,0.7,Metallic,0.9
+28599,Sports Shoes,1.0,Red,0.95,Men,0.9,Sports,1.0,Summer,0.8,Red,0.95
+59275,Watches,1.0,Red,0.95,Women,0.9,Casual,0.8,Summer,0.7,Red,0.95
+51215,Flip Flops,0.95,Fluorescent Green,0.9,Women,0.8,Casual,0.9,Summer,0.9,Green,0.9
+43080,Tops,0.9,Green,0.9,Women,0.95,Casual,0.9,Summer,0.9,Green,0.9
+42940,Belts,1.0,Black,1.0,Men,0.9,Formal,0.9,Summer,0.7,Black,1.0
+43648,Dresses,0.95,Beige,0.9,Women,1.0,Casual,0.9,Summer,0.9,Beige,0.9
+40496,Tops,0.9,Olive,0.9,Women,1.0,Casual,0.9,Summer,0.9,Green,0.9
+35333,Earrings,1.0,Multi,0.8,Women,1.0,Ethnic,0.9,Summer,0.7,Multi,0.8
+21954,Handbags,1.0,Black,1.0,Women,1.0,Casual,0.9,Summer,0.7,Black,1.0
+41718,Sandals,1.0,Grey,0.9,Women,1.0,Casual,0.9,Summer,0.9,Grey,0.9
+8972,Casual Shoes,0.9,Brown,0.9,Men,0.9,Casual,0.9,Summer,0.8,Brown,0.9
+19723,Shirts,1.0,Grey,0.9,Men,1.0,Formal,0.9,Summer,0.8,Grey,0.9
+21148,Tops,0.9,Grey,0.9,Women,1.0,Casual,0.9,Summer,0.8,Grey,0.9
+39869,Sandals,1.0,Blue,0.9,Women,1.0,Casual,0.9,Summer,0.9,Blue,0.9
+2369,Formal Shoes,1.0,Brown,0.9,Men,1.0,Formal,1.0,Winter,0.7,Brown,0.9
+12881,Formal Shoes,1.0,Black,1.0,Men,1.0,Formal,1.0,Winter,0.7,Black,1.0
+7838,Sports Shoes,1.0,White,0.9,Men,1.0,Sports,1.0,Summer,0.8,White,0.9
+2059,Tshirts,1.0,Blue,0.9,Men,1.0,Casual,1.0,Summer,0.9,Blue,0.9
+21674,Watches,1.0,Black,1.0,Men,1.0,Casual,0.9,Summer,0.8,Black,1.0
+26092,Shirts,1.0,Blue,0.9,Men,1.0,Formal,0.8,Summer,0.7,Blue,0.9
+29598,Tshirts,1.0,Blue,0.8,Men,1.0,Casual,1.0,Summer,0.8,Blue,0.8
+2333,Tshirts,1.0,Blue,0.9,Men,1.0,Casual,1.0,Summer,0.9,Blue,0.9
+54033,Handbags,1.0,Teal,0.8,Women,1.0,Casual,0.9,Summer,0.7,Blue,0.8
+54032,Handbags,1.0,Grey,0.9,Women,1.0,Casual,0.9,Summer,0.7,Grey,0.9
+47422,Wallets,1.0,Brown,0.9,Men,1.0,Casual,0.9,Summer,0.7,Brown,0.9
+48116,Belts,1.0,Black,1.0,Men,0.9,Formal,0.8,Summer,0.7,Black,1.0
+12669,Shirts,1.0,Blue,0.8,Men,1.0,Casual,0.9,Summer,0.8,Blue,0.8
+2012,Tshirts,1.0,White,0.9,Men,1.0,Casual,1.0,Summer,0.9,White,0.9
+10582,Watches,1.0,Black,1.0,Men,1.0,Casual,0.8,Summer,0.7,Black,1.0

@@ -1,0 +1,170 @@
+{
+ "ids": [
+  57696,
+  2579,
+  25148,
+  10743,
+  10566,
+  8490,
+  40988,
+  44048,
+  58324,
+  18801
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 8.9,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Face Moisturisers",
+    "baseColour": "Beige",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.7,
+     "season": 0.6
+    }
+   },
+   {
+    "n": 2,
+    "category": "Leggings",
+    "baseColour": "Blue",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 3,
+    "category": "Handbags",
+    "baseColour": "Brown",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Fall",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 4,
+    "category": "Flip Flops",
+    "baseColour": "Red",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.8,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 5,
+    "category": "Tshirts",
+    "baseColour": "Red",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 6,
+    "category": "Tops",
+    "baseColour": "White",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 7,
+    "category": "Tshirts",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 8,
+    "category": "Perfume and Body Mist",
+    "baseColour": "Pink",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.7,
+     "season": 0.6
+    }
+   },
+   {
+    "n": 9,
+    "category": "Flip Flops",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 10,
+    "category": "Belts",
+    "baseColour": "Brown",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Fall",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   }
+  ]
+ }
+}

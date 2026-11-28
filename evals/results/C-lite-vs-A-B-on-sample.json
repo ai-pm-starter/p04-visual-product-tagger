@@ -1,0 +1,136 @@
+{
+ "n_photos": 200,
+ "calls": 20,
+ "models": {
+  "gemini-3.1-flash-lite": 20
+ },
+ "seconds_per_call": 5.2,
+ "seconds_per_photo": 0.52,
+ "invalid_labels": {
+  "category": 0,
+  "baseColour": 0,
+  "gender": 0,
+  "usage": 0,
+  "season": 0
+ },
+ "A": {
+  "category": {
+   "n": 200,
+   "accuracy": 0.565,
+   "balanced_accuracy": 0.4639,
+   "majority_baseline": 0.16,
+   "bar": 0.9
+  },
+  "colour_family": {
+   "n": 200,
+   "accuracy": 0.48,
+   "balanced_accuracy": 0.5964,
+   "majority_baseline": 0.28,
+   "bar": 0.8
+  },
+  "baseColour": {
+   "n": 200,
+   "accuracy": 0.245,
+   "balanced_accuracy": 0.2886,
+   "majority_baseline": 0.275
+  },
+  "gender": {
+   "n": 200,
+   "accuracy": 0.645,
+   "balanced_accuracy": 0.5074,
+   "majority_baseline": 0.535
+  },
+  "usage": {
+   "n": 200,
+   "accuracy": 0.495,
+   "balanced_accuracy": 0.4518,
+   "majority_baseline": 0.81
+  },
+  "season": {
+   "n": 200,
+   "accuracy": 0.175,
+   "balanced_accuracy": 0.2338,
+   "majority_baseline": 0.485
+  }
+ },
+ "B": {
+  "category": {
+   "n": 200,
+   "accuracy": 0.845,
+   "balanced_accuracy": 0.7528,
+   "majority_baseline": 0.16,
+   "bar": 0.9
+  },
+  "colour_family": {
+   "n": 200,
+   "accuracy": 0.76,
+   "balanced_accuracy": 0.7238,
+   "majority_baseline": 0.28,
+   "bar": 0.8
+  },
+  "baseColour": {
+   "n": 200,
+   "accuracy": 0.69,
+   "balanced_accuracy": 0.4402,
+   "majority_baseline": 0.275
+  },
+  "gender": {
+   "n": 200,
+   "accuracy": 0.9,
+   "balanced_accuracy": 0.7262,
+   "majority_baseline": 0.535
+  },
+  "usage": {
+   "n": 200,
+   "accuracy": 0.885,
+   "balanced_accuracy": 0.6083,
+   "majority_baseline": 0.81
+  },
+  "season": {
+   "n": 200,
+   "accuracy": 0.7,
+   "balanced_accuracy": 0.6666,
+   "majority_baseline": 0.485
+  }
+ },
+ "C": {
+  "category": {
+   "n": 200,
+   "accuracy": 0.765,
+   "balanced_accuracy": 0.639,
+   "majority_baseline": 0.16,
+   "bar": 0.9
+  },
+  "colour_family": {
+   "n": 200,
+   "accuracy": 0.74,
+   "balanced_accuracy": 0.7118,
+   "majority_baseline": 0.28,
+   "bar": 0.8
+  },
+  "baseColour": {
+   "n": 200,
+   "accuracy": 0.66,
+   "balanced_accuracy": 0.451,
+   "majority_baseline": 0.275
+  },
+  "gender": {
+   "n": 200,
+   "accuracy": 0.875,
+   "balanced_accuracy": 0.5671,
+   "majority_baseline": 0.535
+  },
+  "usage": {
+   "n": 200,
+   "accuracy": 0.805,
+   "balanced_accuracy": 0.6343,
+   "majority_baseline": 0.81
+  },
+  "season": {
+   "n": 200,
+   "accuracy": 0.455,
+   "balanced_accuracy": 0.2474,
+   "majority_baseline": 0.485
+  }
+ }
+}

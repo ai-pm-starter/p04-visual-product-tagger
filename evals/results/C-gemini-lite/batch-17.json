@@ -1,0 +1,170 @@
+{
+ "ids": [
+  48320,
+  28599,
+  59275,
+  51215,
+  43080,
+  42940,
+  43648,
+  40496,
+  35333,
+  21954
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 4.5,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Bangle",
+    "baseColour": "Silver",
+    "gender": "Women",
+    "usage": "Party",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 0.95,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 2,
+    "category": "Sports Shoes",
+    "baseColour": "Red",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 3,
+    "category": "Watches",
+    "baseColour": "Red",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 4,
+    "category": "Flip Flops",
+    "baseColour": "Fluorescent Green",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 5,
+    "category": "Tops",
+    "baseColour": "Green",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.9,
+     "gender": 0.95,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 6,
+    "category": "Belts",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 7,
+    "category": "Dresses",
+    "baseColour": "Beige",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 8,
+    "category": "Tops",
+    "baseColour": "Olive",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 9,
+    "category": "Earrings",
+    "baseColour": "Multi",
+    "gender": "Women",
+    "usage": "Ethnic",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.8,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 10,
+    "category": "Handbags",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   }
+  ]
+ }
+}

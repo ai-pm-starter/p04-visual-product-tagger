@@ -1,0 +1,170 @@
+{
+ "ids": [
+  26787,
+  7569,
+  9155,
+  54942,
+  24641,
+  34729,
+  25440,
+  37286,
+  15781,
+  46562
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 3.1,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Shirts",
+    "baseColour": "Beige",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 2,
+    "category": "Tshirts",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 3,
+    "category": "Tops",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 4,
+    "category": "Tshirts",
+    "baseColour": "Lime Green",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 5,
+    "category": "Cufflinks",
+    "baseColour": "Purple",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Fall",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.6
+    }
+   },
+   {
+    "n": 6,
+    "category": "Duffel Bag",
+    "baseColour": "Navy Blue",
+    "gender": "Unisex",
+    "usage": "Travel",
+    "season": "Fall",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.8,
+     "usage": 1.0,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 7,
+    "category": "Sports Shoes",
+    "baseColour": "Green",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 8,
+    "category": "Tshirts",
+    "baseColour": "Brown",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 9,
+    "category": "Briefs",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Home",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 10,
+    "category": "Watches",
+    "baseColour": "Yellow",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   }
+  ]
+ }
+}

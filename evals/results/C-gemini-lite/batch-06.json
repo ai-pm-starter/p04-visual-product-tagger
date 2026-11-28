@@ -1,0 +1,170 @@
+{
+ "ids": [
+  27629,
+  31435,
+  57761,
+  42235,
+  43630,
+  49674,
+  6655,
+  50351,
+  12441,
+  6388
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 4.2,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Shorts",
+    "baseColour": "White",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 2,
+    "category": "Trousers",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Winter",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 3,
+    "category": "Face Moisturisers",
+    "baseColour": "Beige",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.8,
+     "gender": 0.7,
+     "usage": 0.6,
+     "season": 0.6
+    }
+   },
+   {
+    "n": 4,
+    "category": "Dresses",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 5,
+    "category": "Tops",
+    "baseColour": "Red",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 1.0
+    }
+   },
+   {
+    "n": 6,
+    "category": "Sunglasses",
+    "baseColour": "Black",
+    "gender": "Unisex",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.9,
+     "season": 1.0
+    }
+   },
+   {
+    "n": 7,
+    "category": "Flip Flops",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 1.0
+    }
+   },
+   {
+    "n": 8,
+    "category": "Kurtis",
+    "baseColour": "Beige",
+    "gender": "Women",
+    "usage": "Ethnic",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 9,
+    "category": "Wallets",
+    "baseColour": "Brown",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Fall",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.6
+    }
+   },
+   {
+    "n": 10,
+    "category": "Sports Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "ids": [
+  52338,
+  23785,
+  18001,
+  25442,
+  58879,
+  9029,
+  11095,
+  7447,
+  48258,
+  46293
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 4.9,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Clutches",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Party",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 2,
+    "category": "Sunglasses",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 3,
+    "category": "Capris",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 4,
+    "category": "Sports Shoes",
+    "baseColour": "Grey",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 5,
+    "category": "Ties",
+    "baseColour": "Maroon",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 6,
+    "category": "Formal Shoes",
+    "baseColour": "Tan",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 7,
+    "category": "Tops",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Winter",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 8,
+    "category": "Tshirts",
+    "baseColour": "Orange",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 9,
+    "category": "Tshirts",
+    "baseColour": "Black",
+    "gender": "Boys",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 10,
+    "category": "Perfume and Body Mist",
+    "baseColour": "White",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.8
+    }
+   }
+  ]
+ }
+}

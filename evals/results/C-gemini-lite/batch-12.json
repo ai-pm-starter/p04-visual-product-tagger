@@ -1,0 +1,170 @@
+{
+ "ids": [
+  34167,
+  4357,
+  3084,
+  5185,
+  21174,
+  36329,
+  46647,
+  24302,
+  43911,
+  24921
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 5.8,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Dresses",
+    "baseColour": "White",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.8,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 2,
+    "category": "Tshirts",
+    "baseColour": "Green",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 1.0
+    }
+   },
+   {
+    "n": 3,
+    "category": "Tshirts",
+    "baseColour": "Red",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 1.0
+    }
+   },
+   {
+    "n": 4,
+    "category": "Tshirts",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 1.0
+    }
+   },
+   {
+    "n": 5,
+    "category": "Tops",
+    "baseColour": "Pink",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.85,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 6,
+    "category": "Casual Shoes",
+    "baseColour": "Purple",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 7,
+    "category": "Perfume and Body Mist",
+    "baseColour": "White",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.8,
+     "gender": 0.8,
+     "usage": 0.7,
+     "season": 0.6
+    }
+   },
+   {
+    "n": 8,
+    "category": "Casual Shoes",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 9,
+    "category": "Jackets",
+    "baseColour": "White",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Spring",
+    "confidence": {
+     "category": 0.85,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 10,
+    "category": "Tops",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 1.0
+    }
+   }
+  ]
+ }
+}

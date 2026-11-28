@@ -64,3 +64,35 @@ The CLIP image model stays frozen; for each tag a **logistic-regression layer** 
 | 90% | 67% · 97.4% | 29% · 95.4% |
 
 So with a review threshold, both bars can be met on the products the model accepts, and the rest go to a human. P4-07 picks the threshold.
+
+## C. Gemini vision on 200 test photos (P4-05, Nov 28, 2026)
+A fixed random sample of **200 test photos** (`evals/results/C-gemini-sample-ids.csv`, seed 7), sent **10 photos per request** (20 calls) with the same tag lists as A and B; any answer outside the lists counts as wrong. Gemini also reports its own confidence per tag. Script: `scripts/gemini_tagger.py`.
+
+**Model actually used: `gemini-3.1-flash-lite` (the fallback) for all 20 calls.** `gemini-3.6-flash` had used up its free daily quota (429) after the P3 eval earlier that day and was also overloaded (503). Results: `evals/results/C-gemini-lite-*`. A rerun with 3.6 Flash only is ready (`python scripts/gemini_tagger.py --main-only`, results in `C-gemini-main-*`) once the quota resets.
+
+**All three on the same 200 photos:**
+
+| Tag | A: CLIP zero-shot | **B: CLIP + trained layer** | C: Gemini 3.1 Flash Lite |
+|---|---|---|---|
+| Category | 56.5% | **84.5%** | 76.5% |
+| Colour family | 48.0% | **76.0%** | 74.0% |
+| Colour, exact | 24.5% | **69.0%** | 66.0% |
+| Gender | 64.5% | **90.0%** | 87.5% |
+| Usage | 49.5% | **88.5%** | 80.5% |
+| Season | 17.5% | **70.0%** | 45.5% |
+
+(200 photos is a small sample: a difference of a few points, e.g. colour family 76% vs 74%, is within noise. On the full test set B scores 87.2% category and 73.1% colour family.)
+
+| | A | B | C (Flash Lite) |
+|---|---|---|---|
+| Time per photo | 19 ms (laptop GPU, batched) | 19 ms + < 1 ms | **0.52 s** (5.2 s per call of 10) |
+| Runs where | laptop | laptop | Google's servers |
+| Training needed | none | 31k tagged photos, ~2.5 min | none |
+| Invalid tags | n/a | n/a | 0 of 1,000 |
+| Cost | €0 | €0 | €0 on the free tier (≈ 20 calls a day per model); paid use is billed per token, see Google's pricing page |
+
+**What it shows (so far):**
+- **Training on our own tagged photos wins.** B beats the off-the-shelf API on every tag, and is ~25× faster per photo, free, and keeps images in-house.
+- **Gemini knows fashion without training:** it beats CLIP zero-shot by 20–30 points on category, colour and usage, and never picked a tag outside the lists.
+- **Gemini is worst on season** (45.5%, below the 48% majority guess): like CLIP zero-shot, it reasons from the photo, while season is a catalogue convention that only the trained layer picks up.
+- **Open question:** whether the stronger `gemini-3.6-flash` closes the gap to B. Rerun planned.

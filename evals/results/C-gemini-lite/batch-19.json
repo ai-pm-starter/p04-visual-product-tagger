@@ -1,0 +1,170 @@
+{
+ "ids": [
+  26092,
+  29598,
+  2333,
+  54033,
+  54032,
+  47422,
+  48116,
+  12669,
+  2012,
+  10582
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 4.9,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Shirts",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 2,
+    "category": "Tshirts",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.8,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 3,
+    "category": "Tshirts",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 4,
+    "category": "Handbags",
+    "baseColour": "Teal",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.8,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 5,
+    "category": "Handbags",
+    "baseColour": "Grey",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 6,
+    "category": "Wallets",
+    "baseColour": "Brown",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 7,
+    "category": "Belts",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 8,
+    "category": "Shirts",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.8,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 9,
+    "category": "Tshirts",
+    "baseColour": "White",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 10,
+    "category": "Watches",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   }
+  ]
+ }
+}

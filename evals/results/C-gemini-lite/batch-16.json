@@ -1,0 +1,170 @@
+{
+ "ids": [
+  30730,
+  53997,
+  14300,
+  28270,
+  34444,
+  28412,
+  6482,
+  14912,
+  8461,
+  22140
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 4.0,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Night suits",
+    "baseColour": "Purple",
+    "gender": "Women",
+    "usage": "Home",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.98,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 2,
+    "category": "Handbags",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.95,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 3,
+    "category": "Tshirts",
+    "baseColour": "Multi",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 4,
+    "category": "Deodorant",
+    "baseColour": "Red",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.7,
+     "season": 0.6
+    }
+   },
+   {
+    "n": 5,
+    "category": "Tshirts",
+    "baseColour": "Beige",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 6,
+    "category": "Sunglasses",
+    "baseColour": "Black",
+    "gender": "Unisex",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.8,
+     "usage": 0.9,
+     "season": 1.0
+    }
+   },
+   {
+    "n": 7,
+    "category": "Tshirts",
+    "baseColour": "Green",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 8,
+    "category": "Tshirts",
+    "baseColour": "Maroon",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 9,
+    "category": "Tops",
+    "baseColour": "Pink",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 10,
+    "category": "Formal Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.7
+    }
+   }
+  ]
+ }
+}

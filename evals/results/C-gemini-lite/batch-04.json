@@ -1,0 +1,170 @@
+{
+ "ids": [
+  59826,
+  26947,
+  54000,
+  42228,
+  54694,
+  51541,
+  13541,
+  4678,
+  59231,
+  29931
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 6.2,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Shirts",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 2,
+    "category": "Tshirts",
+    "baseColour": "Purple",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 3,
+    "category": "Handbags",
+    "baseColour": "Beige",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 4,
+    "category": "Tops",
+    "baseColour": "Green",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 5,
+    "category": "Kurtis",
+    "baseColour": "Purple",
+    "gender": "Women",
+    "usage": "Ethnic",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 6,
+    "category": "Watches",
+    "baseColour": "Beige",
+    "gender": "Women",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 7,
+    "category": "Sandals",
+    "baseColour": "Purple",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 1.0
+    }
+   },
+   {
+    "n": 8,
+    "category": "Backpacks",
+    "baseColour": "Black",
+    "gender": "Unisex",
+    "usage": "Travel",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 9,
+    "category": "Watches",
+    "baseColour": "Brown",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 10,
+    "category": "Watches",
+    "baseColour": "Silver",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   }
+  ]
+ }
+}

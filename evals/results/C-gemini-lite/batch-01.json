@@ -1,0 +1,170 @@
+{
+ "ids": [
+  35894,
+  47543,
+  57070,
+  51724,
+  33574,
+  35928,
+  2233,
+  24522,
+  55329,
+  35418
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 5.8,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Tshirts",
+    "baseColour": "Green",
+    "gender": "Boys",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 2,
+    "category": "Flats",
+    "baseColour": "Beige",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 3,
+    "category": "Leggings",
+    "baseColour": "Navy Blue",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.95,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 4,
+    "category": "Sunglasses",
+    "baseColour": "Brown",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 1.0
+    }
+   },
+   {
+    "n": 5,
+    "category": "Tshirts",
+    "baseColour": "White",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 6,
+    "category": "Wallets",
+    "baseColour": "Tan",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 7,
+    "category": "Sports Sandals",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 8,
+    "category": "Kurtis",
+    "baseColour": "Grey",
+    "gender": "Women",
+    "usage": "Ethnic",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 9,
+    "category": "Other",
+    "baseColour": "Brown",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.8,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.7,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 10,
+    "category": "Formal Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Winter",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   }
+  ]
+ }
+}

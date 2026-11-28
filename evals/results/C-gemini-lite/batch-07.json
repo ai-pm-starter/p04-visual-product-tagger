@@ -1,0 +1,170 @@
+{
+ "ids": [
+  17844,
+  11151,
+  57524,
+  2640,
+  48243,
+  45921,
+  1584,
+  58011,
+  57528,
+  4994
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 3.7,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Sports Shoes",
+    "baseColour": "White",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 2,
+    "category": "Other",
+    "baseColour": "Silver",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.7,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.6,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 3,
+    "category": "Formal Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Winter",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 4,
+    "category": "Formal Shoes",
+    "baseColour": "Brown",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Winter",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 5,
+    "category": "Tshirts",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 6,
+    "category": "Watches",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 7,
+    "category": "Jackets",
+    "baseColour": "White",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Winter",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 8,
+    "category": "Tshirts",
+    "baseColour": "Blue",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 9,
+    "category": "Formal Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Formal",
+    "season": "Winter",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 10,
+    "category": "Sports Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   }
+  ]
+ }
+}

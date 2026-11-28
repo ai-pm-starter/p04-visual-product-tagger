@@ -1,0 +1,170 @@
+{
+ "ids": [
+  43236,
+  13167,
+  28174,
+  39676,
+  56570,
+  5067,
+  4628,
+  51376,
+  19732,
+  50545
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 6.1,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Casual Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 2,
+    "category": "Sports Shoes",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 0.95,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 3,
+    "category": "Sunglasses",
+    "baseColour": "Brown",
+    "gender": "Unisex",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 4,
+    "category": "Casual Shoes",
+    "baseColour": "White",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 5,
+    "category": "Face Moisturisers",
+    "baseColour": "White",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.95,
+     "gender": 0.7,
+     "usage": 0.6,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 6,
+    "category": "Watches",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 7,
+    "category": "Sports Sandals",
+    "baseColour": "Brown",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.95,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 8,
+    "category": "Casual Shoes",
+    "baseColour": "White",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 9,
+    "category": "Tshirts",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.95,
+     "gender": 0.95,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 10,
+    "category": "Briefs",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.95,
+     "usage": 0.8,
+     "season": 0.8
+    }
+   }
+  ]
+ }
+}

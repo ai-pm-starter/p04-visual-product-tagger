@@ -1,0 +1,170 @@
+{
+ "ids": [
+  28367,
+  8372,
+  55080,
+  34063,
+  56348,
+  20348,
+  31587,
+  23224,
+  55897,
+  18577
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 4.1,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Sunglasses",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 2,
+    "category": "Tshirts",
+    "baseColour": "Blue",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 0.9,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 3,
+    "category": "Foundation and Primer",
+    "baseColour": "Bronze",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.8,
+     "gender": 0.9,
+     "usage": 0.7,
+     "season": 0.6
+    }
+   },
+   {
+    "n": 4,
+    "category": "Dresses",
+    "baseColour": "Pink",
+    "gender": "Girls",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 5,
+    "category": "Watches",
+    "baseColour": "Grey",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 6,
+    "category": "Kurtis",
+    "baseColour": "Purple",
+    "gender": "Women",
+    "usage": "Ethnic",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 7,
+    "category": "Tshirts",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   },
+   {
+    "n": 8,
+    "category": "Kurtis",
+    "baseColour": "White",
+    "gender": "Women",
+    "usage": "Ethnic",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.9,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 9,
+    "category": "Nail Polish",
+    "baseColour": "Rust",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.8,
+     "gender": 1.0,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 10,
+    "category": "Tshirts",
+    "baseColour": "Purple",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 1.0,
+     "gender": 1.0,
+     "usage": 1.0,
+     "season": 0.9
+    }
+   }
+  ]
+ }
+}

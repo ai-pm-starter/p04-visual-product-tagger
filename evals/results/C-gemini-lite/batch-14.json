@@ -1,0 +1,170 @@
+{
+ "ids": [
+  42813,
+  7070,
+  28874,
+  24426,
+  40456,
+  55955,
+  58260,
+  58478,
+  17060,
+  17490
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "seconds": 5.7,
+ "answer": {
+  "items": [
+   {
+    "n": 1,
+    "category": "Briefs",
+    "baseColour": "Black",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 2,
+    "category": "Tshirts",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.9,
+     "gender": 0.95,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 3,
+    "category": "Kurtis",
+    "baseColour": "Blue",
+    "gender": "Women",
+    "usage": "Ethnic",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.8,
+     "gender": 0.95,
+     "usage": 0.9,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 4,
+    "category": "Sports Shoes",
+    "baseColour": "Blue",
+    "gender": "Men",
+    "usage": "Sports",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.9,
+     "gender": 0.9,
+     "usage": 0.95,
+     "season": 0.8
+    }
+   },
+   {
+    "n": 5,
+    "category": "Casual Shoes",
+    "baseColour": "Brown",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Fall",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 6,
+    "category": "Nail Polish",
+    "baseColour": "Red",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 0.7,
+     "season": 0.6
+    }
+   },
+   {
+    "n": 7,
+    "category": "Handbags",
+    "baseColour": "Blue",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.9,
+     "baseColour": 0.8,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 8,
+    "category": "Wallets",
+    "baseColour": "Brown",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 9,
+    "category": "Belts",
+    "baseColour": "Brown",
+    "gender": "Women",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 1.0,
+     "baseColour": 0.9,
+     "gender": 0.8,
+     "usage": 0.8,
+     "season": 0.7
+    }
+   },
+   {
+    "n": 10,
+    "category": "Flip Flops",
+    "baseColour": "Black",
+    "gender": "Men",
+    "usage": "Casual",
+    "season": "Summer",
+    "confidence": {
+     "category": 0.95,
+     "baseColour": 0.95,
+     "gender": 0.9,
+     "usage": 0.9,
+     "season": 0.9
+    }
+   }
+  ]
+ }
+}
