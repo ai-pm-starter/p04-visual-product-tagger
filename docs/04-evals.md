@@ -96,3 +96,50 @@ A fixed random sample of **200 test photos** (`evals/results/C-gemini-sample-ids
 - **Gemini knows fashion without training:** it beats CLIP zero-shot by 20–30 points on category, colour and usage, and never picked a tag outside the lists.
 - **Gemini is worst on season** (45.5%, below the 48% majority guess): like CLIP zero-shot, it reasons from the photo, while season is a catalogue convention that only the trained layer picks up.
 - **Open question:** whether the stronger `gemini-3.6-flash` closes the gap to B. Rerun planned.
+
+## Full comparison and recommendation (P4-06, Nov 28, 2026)
+
+### Accuracy
+Full test set (6,644) for A and B; the 200-photo sample for C (see above).
+
+| | A: CLIP zero-shot | **B: CLIP + trained layer** | C: Gemini 3.1 Flash Lite (200) |
+|---|---|---|---|
+| Category (bar 90%) | 59.3% | **87.2%** | 76.5% (B on the same 200: 84.5%) |
+| Colour family (bar 80%) | 52.2% | **73.1%** | 74.0% (B: 76.0%) |
+| Gender · Usage · Season | 61.7 · 49.9 · 19.2% | **89.8 · 90.9 · 71.0%** | 87.5 · 80.5 · 45.5% |
+
+**Where B goes wrong** (`scripts/confusion.py`):
+
+![Category confusion, B](images/confusion-category.png)
+![Colour confusion, B](images/confusion-colour.png)
+
+- **Category:** the misses sit between look-alike types: Sports ↔ Casual Shoes, Tops ↔ T-shirts, Flats → Heels. Weakest common types: **Tunics 12%** (mostly called Kurtas/Tops), **Flats 28%**, **Kurtis 31%** (called Kurtas), Dresses and Clutches 64%.
+- **Colour family:** Black 86%, Blue 83%, but **Grey 46%** (19% called Black), **Beige 43%** (called White or Brown), **Multi 28%**. Dark and pale shades blur at 60 × 80 px.
+
+### Speed (one photo at a time, end to end, as in the app)
+`scripts/time_single.py`, 50 test photos after warm-up.
+
+| | Median | 95th percentile | Bar < 2 s |
+|---|---|---|---|
+| B on CPU, 2 threads (≈ free Hugging Face Space) | **82 ms** | 165 ms | ✓ |
+| B on the M1 GPU | 34 ms | 76 ms | ✓ |
+| C, Gemini (10 photos per call) | 0.52 s per photo | calls took 3–9 s | ✓ in batch; a single-photo call wasn't measured |
+
+Model load: about 1–5 s once at app start (plus a ~600 MB download the first time).
+
+### Cost per 1,000 products
+| | A / B (CLIP, own hardware) | C (Gemini API) |
+|---|---|---|
+| Compute | **~82 s of a 2-core CPU** (B) | **100 calls: ~1.12 M input tokens + ~83 k output tokens** (measured with Google's token counter: each 60 × 80 photo costs **1,064 tokens**; prompt 546; answer ~830 per call of 10) |
+| Money | €0 on a laptop or a free Hugging Face Space | €0 on the free tier, which allows only ~20 calls a day per model ≈ **200 products a day** (1,000 products ≈ 5 days). Paid: multiply the token counts by Google's current per-token prices |
+| One-off setup | B: 31k already-tagged photos, 14 min to embed, ~2.5 min to train | none |
+| Data leaves the company | no | yes, every photo |
+
+### Recommendation
+1. **Use B (CLIP + trained layer) as the default tagger.** Most accurate on every tag, 82 ms per photo on a cheap CPU, €0, photos stay in-house, and the model file is 0.29 MB.
+2. **Don't auto-publish every tag.** B misses the 90% / 80% bars on all products (87.2% / 73.1%), but is far more accurate when it is confident (P4-04 preview). **P4-07 sets a confidence threshold;** below it, a person checks.
+3. **Use an API like Gemini only where B can't work:** new product types with no tagged examples yet (B can only output types it was trained on), or to pre-tag a first batch so people correct rather than type. Not as the main tagger: less accurate here, ~25× slower, quota-bound on the free tier, and every photo leaves the company.
+4. **Don't trust any approach for season** without review: it is a catalogue convention; even B gets only 71%.
+5. **Biggest lever for accuracy:** the 60 × 80 px photos. Real shop photos are far larger; with them, colour and look-alike types would likely improve (to verify with the full-size dataset, which is 25 GB).
+
+Decision record: [ADR-001](decisions/ADR-001-trained-layer-vs-api.md).

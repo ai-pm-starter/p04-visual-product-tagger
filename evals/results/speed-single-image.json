@@ -1,0 +1,14 @@
+{
+ "cpu": {
+  "model_load_s": 1.3,
+  "median_ms": 82.3,
+  "p95_ms": 165.0,
+  "n": 50
+ },
+ "mps": {
+  "model_load_s": 4.9,
+  "median_ms": 34.4,
+  "p95_ms": 75.5,
+  "n": 50
+ }
+}
