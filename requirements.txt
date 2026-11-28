@@ -1,0 +1,7 @@
+# App (P4-08) and hosted demo (P4-09)
+streamlit>=1.40
+torch>=2.4
+transformers>=4.45
+numpy>=1.26
+pandas>=2.2
+pillow>=10.0

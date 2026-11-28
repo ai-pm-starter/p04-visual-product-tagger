@@ -1,0 +1,10 @@
+# Laptop only: data, evals, tests
+-r requirements.txt
+kaggle
+six
+scikit-learn>=1.5
+matplotlib>=3.8
+tqdm
+python-dotenv>=1.0
+google-genai>=1.0
+pytest>=8
