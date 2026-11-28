@@ -1,0 +1,75 @@
+{
+ "category": {
+  "n": 6644,
+  "accuracy": 0.8722,
+  "balanced_accuracy": 0.7676,
+  "majority_baseline": 0.1595,
+  "bar": 0.9
+ },
+ "colour_family": {
+  "n": 6642,
+  "accuracy": 0.7307,
+  "balanced_accuracy": 0.6474,
+  "majority_baseline": 0.2151,
+  "bar": 0.8
+ },
+ "baseColour": {
+  "n": 6642,
+  "accuracy": 0.6755,
+  "balanced_accuracy": 0.2746,
+  "majority_baseline": 0.2115
+ },
+ "gender": {
+  "n": 6644,
+  "accuracy": 0.8975,
+  "balanced_accuracy": 0.7539,
+  "majority_baseline": 0.4998
+ },
+ "usage": {
+  "n": 6601,
+  "accuracy": 0.9088,
+  "balanced_accuracy": 0.4568,
+  "majority_baseline": 0.782
+ },
+ "season": {
+  "n": 6644,
+  "accuracy": 0.7101,
+  "balanced_accuracy": 0.6957,
+  "majority_baseline": 0.4791
+ },
+ "_notes": {
+  "tuning": {
+   "category": {
+    "C": 100.0,
+    "val_accuracy": 0.8769,
+    "train_seconds_all_C": 36.1
+   },
+   "baseColour": {
+    "C": 10.0,
+    "val_accuracy": 0.6831,
+    "train_seconds_all_C": 53.3
+   },
+   "colour_family": {
+    "C": 10.0,
+    "val_accuracy": 0.7429,
+    "train_seconds_all_C": 24.4
+   },
+   "gender": {
+    "C": 30.0,
+    "val_accuracy": 0.8996,
+    "train_seconds_all_C": 12.4
+   },
+   "usage": {
+    "C": 30.0,
+    "val_accuracy": 0.9031,
+    "train_seconds_all_C": 12.7
+   },
+   "season": {
+    "C": 100.0,
+    "val_accuracy": 0.709,
+    "train_seconds_all_C": 16.8
+   }
+  },
+  "colour_family_mapped_from_exact_accuracy": 0.7322
+ }
+}

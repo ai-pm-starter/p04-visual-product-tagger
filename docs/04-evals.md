@@ -34,3 +34,33 @@ Targets (PM, Nov 28): **category** = the 70 article types with ≥ 50 products, 
 - **Gender:** Men → Boys (1,029): from a product photo alone, "men's" and "boys'" clothes look alike.
 
 **Takeaway:** zero-shot is a useful free starting point (3–4× better than guessing on category and colour) but **far from the bars**. It knows general concepts, not this catalogue's own definitions and tag frequencies. That is exactly what approach B (a small layer trained on our tagged photos) should fix.
+
+## B. CLIP + trained layer, "linear probe" (P4-04, Nov 28, 2026)
+The CLIP image model stays frozen; for each tag a **logistic-regression layer** is trained on the 512-number CLIP embeddings of the **31,153 train photos**. Its strength C is chosen on the validation split (grid 1–100), then scored once on the test split. Script: `scripts/linear_probe.py`. Weights: `app/models/linear_probe.npz` (**0.29 MB**, ships with the app). Predictions: `evals/results/B-linear-probe-test.csv`.
+
+| Tag | A: zero-shot | **B: linear probe** | Balanced (B) | Always-most-common | Bar |
+|---|---|---|---|---|---|
+| **Category** (71) | 59.3% | **87.2%** | 76.8% | 16.0% | 90% ✗ (close) |
+| **Colour family** (14) | 52.2% | **73.1%** | 64.7% | 21.5% | 80% ✗ |
+| Colour, exact (46) | 26.8% | 67.6% | 27.5% | 21.2% | |
+| Gender (5) | 61.7% | 89.8% | 75.4% | 50.0% | |
+| Usage (8) | 49.9% | 90.9% | 45.7% | 78.2% | |
+| Season (4) | 19.2% | 71.0% | 69.6% | 47.9% | |
+
+**Training:** about 2.5 minutes for all tags and all strengths on the M1 CPU (it reuses the embeddings, so no photo is processed again). **Prediction:** the same 18.8 ms CLIP embedding per image, plus well under 1 ms for the layer. **Cost:** €0, local.
+
+**What changed vs zero-shot:** the layer learns this catalogue's own lines (Kurta vs Kurti) and how common each tag is. The remaining errors are genuinely hard on 60 × 80 px photos:
+- **Category:** Sports ↔ Casual Shoes (81 both ways), Tops ↔ T-shirts (71), Flats → Heels (36).
+- **Colour family:** dark colours collapse into Black (Grey → Black 94, Blue → Black 67, Brown → Black 56).
+- **Usage looks good (91%) but mostly says "Casual":** balanced accuracy is 46%, so rare usages (Formal, Party) are rarely caught.
+- **Season is better than guessing (71% vs 48%)**, so the photo does carry some signal (wool and coats → Winter), but it is still the weakest tag.
+
+**Confidence works, which matters for P4-07:**
+
+| Only accept the tag when the layer is at least … sure | Category: share of products · accuracy | Colour family: share · accuracy |
+|---|---|---|
+| 50% | 96% · 89.5% | 82% · 79.8% |
+| 70% | 85% · **93.4%** | 60% · **87.9%** |
+| 90% | 67% · 97.4% | 29% · 95.4% |
+
+So with a review threshold, both bars can be met on the products the model accepts, and the rest go to a human. P4-07 picks the threshold.
