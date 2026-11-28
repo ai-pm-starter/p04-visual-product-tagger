@@ -27,3 +27,5 @@ What was verified before that: the Space's Docker image (`space/Dockerfile`, CPU
 **Instead: Streamlit Community Cloud** (free, no card), like P3. Changes for its free tier (about 1–2.7 GB RAM):
 - `app/tagger.py` loads **only CLIP's image half** (`CLIPVisionModelWithProjection`): same embeddings (tests still match the eval on all 8 samples), and the whole app peaks at **~670 MB** of memory.
 - `requirements.txt` installs **CPU-only PyTorch** (`torch==2.15.0+cpu` from PyTorch's CPU index); checked that it resolves on Linux / Python 3.12 with no GPU packages. Laptop setup moved to `requirements-dev.txt`.
+
+**Live (Nov 28, 2026):** https://visual-appduct-tagger.streamlit.app/ (Streamlit Community Cloud, Python 3.12, no secrets). Checked: opens without signing in; samples tag exactly as locally (silver sandal → review on colour; Lotto navy shoes → auto-tag, all tags right); **85–117 ms per photo** on Streamlit's CPU.
