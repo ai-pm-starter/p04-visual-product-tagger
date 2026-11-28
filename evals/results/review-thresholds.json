@@ -1,0 +1,86 @@
+{
+ "no review": {
+  "tags": {
+   "category": {
+    "auto_share": 1.0,
+    "accuracy_auto": 0.8722
+   },
+   "colour_family": {
+    "auto_share": 1.0,
+    "accuracy_auto": 0.7307
+   }
+  },
+  "products_auto": 1.0,
+  "products_review": 0.0,
+  "auto_products_both_tags_right": 0.6355
+ },
+ "looser": {
+  "target": {
+   "category": 0.85,
+   "colour_family": 0.75
+  },
+  "threshold": {
+   "category": 0.2,
+   "colour_family": 0.29
+  },
+  "tags": {
+   "category": {
+    "auto_share": 0.9997,
+    "accuracy_auto": 0.8725
+   },
+   "colour_family": {
+    "auto_share": 0.9813,
+    "accuracy_auto": 0.7396
+   }
+  },
+  "products_auto": 0.981,
+  "products_review": 0.019,
+  "auto_products_both_tags_right": 0.6439
+ },
+ "meet the bars": {
+  "target": {
+   "category": 0.9,
+   "colour_family": 0.8
+  },
+  "threshold": {
+   "category": 0.51,
+   "colour_family": 0.47
+  },
+  "tags": {
+   "category": {
+    "auto_share": 0.953,
+    "accuracy_auto": 0.8972
+   },
+   "colour_family": {
+    "auto_share": 0.853,
+    "accuracy_auto": 0.7864
+   }
+  },
+  "products_auto": 0.8137,
+  "products_review": 0.1863,
+  "auto_products_both_tags_right": 0.7022
+ },
+ "stricter": {
+  "target": {
+   "category": 0.95,
+   "colour_family": 0.9
+  },
+  "threshold": {
+   "category": 0.76,
+   "colour_family": 0.74
+  },
+  "tags": {
+   "category": {
+    "auto_share": 0.8082,
+    "accuracy_auto": 0.9449
+   },
+   "colour_family": {
+    "auto_share": 0.5498,
+    "accuracy_auto": 0.8932
+   }
+  },
+  "products_auto": 0.4428,
+  "products_review": 0.5572,
+  "auto_products_both_tags_right": 0.8372
+ }
+}

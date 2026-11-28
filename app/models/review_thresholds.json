@@ -1,0 +1,9 @@
+{
+ "chosen_by": "PM, Nov 28, 2026",
+ "option": "meet the bars",
+ "thresholds": {
+  "category": 0.51,
+  "colour_family": 0.47
+ },
+ "rule": "A product goes to human review when category or colour-family confidence is below its threshold."
+}

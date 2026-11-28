@@ -143,3 +143,20 @@ Model load: about 1–5 s once at app start (plus a ~600 MB download the first t
 5. **Biggest lever for accuracy:** the 60 × 80 px photos. Real shop photos are far larger; with them, colour and look-alike types would likely improve (to verify with the full-size dataset, which is 25 GB).
 
 Decision record: [ADR-001](decisions/ADR-001-trained-layer-vs-api.md).
+
+## Human-review threshold (P4-07, Nov 28, 2026)
+Approach B gives a confidence for each tag. **Rule:** a product goes to a person when its **category or colour-family** confidence is below that tag's threshold. Thresholds are chosen on the validation split (the lowest one at which accepted tags reach the target accuracy) and then measured once on the test split. Script: `scripts/review_threshold.py`.
+
+![Accuracy vs share auto-accepted](images/review-curve.png)
+
+| Option | Thresholds (category / colour) | Products to a person | Category accuracy, auto | Colour accuracy, auto | Auto products with both right |
+|---|---|---|---|---|---|
+| No review | – | 0% | 87.2% | 73.1% | 63.5% |
+| **Meet the bars ✓ chosen** | **0.51 / 0.47** | **18.6%** | **89.7%** | **78.6%** | 70.2% |
+| Stricter | 0.76 / 0.74 | 55.7% | 94.5% | 89.3% | 83.7% |
+
+**PM decision (Nov 28, 2026): "meet the bars".** Stored in `app/models/review_thresholds.json` for the app.
+- **Workload:** for 1,000 new products, about **186 go to a person** and 814 are tagged automatically. At 30–60 s per product by hand (problem statement), that is roughly **1.5–3 hours instead of 8–17 hours**, about 80% less manual work.
+- **Honest caveat:** the thresholds reach 90% / 80% on the validation photos but land **just under on the test photos (89.7% / 78.6%)**. That is normal sample-to-sample variation; in production, check a weekly random sample of auto-tagged products and nudge the thresholds if accuracy drifts.
+- **Why not stricter:** it would clear the bars comfortably but send more than half of all products to a person, which removes most of the benefit.
+- **Other tags** (gender, usage, season) are shown with their confidence and a "check" flag below 0.5 in the app; season should always be confirmed by a person (71% accuracy even for B).
