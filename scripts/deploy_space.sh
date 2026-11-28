@@ -4,7 +4,7 @@
 set -euo pipefail
 SPACE="${1:?Usage: bash scripts/deploy_space.sh <hf-username>/<space-name>}"
 HF=".venv/bin/hf"
-$HF repo create "$SPACE" --repo-type space --space-sdk docker --exist-ok >/dev/null
+$HF repos create "$SPACE" --type space --sdk docker --public --exist-ok >/dev/null
 $HF upload "$SPACE" space/README.md README.md --repo-type space --commit-message "Space card"
 $HF upload "$SPACE" space/Dockerfile Dockerfile --repo-type space --commit-message "Dockerfile"
 $HF upload "$SPACE" requirements.txt requirements.txt --repo-type space --commit-message "Requirements"

@@ -18,3 +18,8 @@
 - **Uploads:** a note warns that the model learned from 60 × 80 px catalogue thumbnails, so photos with people or scenes will be less accurate.
 - **Speed:** ~80 ms per photo in a standalone CPU test; 0.1–0.9 s inside the local Streamlit app (shared CPU). The model is warmed up at start-up.
 - **Tests** (`tests/test_app.py`, 3 passing): the app's tags match the eval's for all 8 samples (category identical, confidence within 5 points); the review rule is applied as chosen; the app renders.
+
+## Hosting (P4-09)
+**Hugging Face Spaces didn't work on a free account (Nov 28, 2026).** Creating a Docker Space returned **402 Payment Required**: Docker and Gradio Spaces on the free CPU now need a PRO subscription (personal account) or a Team/Enterprise plan (organisation). Only static Spaces are free. The kit rule is no card anywhere, so no Space was created.
+
+What was verified before that: the Space's Docker image (`space/Dockerfile`, CPU-only PyTorch, CLIP baked in) builds and runs locally, and tags the samples exactly like the eval. `scripts/deploy_space.sh` works with the current `hf` CLI (`hf repos create`), for anyone with a paid plan.
