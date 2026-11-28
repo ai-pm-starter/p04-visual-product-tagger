@@ -12,7 +12,7 @@ Checked Nov 28, 2026 (P4-02).
 
 ## Size
 - **44,441 products** with an image (44,446 label rows; 5 have no image).
-- **Images: 60 × 80 px** (some 60 × 60): tiny thumbnails, product on a plain white background, no models.
+- **Images: 60 × 80 px** (some 60 × 60): tiny thumbnails on a plain white background. Mostly the product alone; some clothing photos show a model wearing it.
 - `styles.csv`: 22 rows have commas in the product name and break a normal CSV parse. `scripts/prepare_data.py` recovers them, since the name is the last column.
 
 ## Columns
@@ -37,7 +37,7 @@ Checked Nov 28, 2026 (P4-02).
 - **Season can't really be seen** in most photos (a T-shirt sold in Fall looks the same in Summer). It reflects the catalogue, not the image. Expect low accuracy; it may be better to drop it.
 - **Gender is partly invisible** too (Unisex vs Men for a watch or bag).
 - **Indian-market catalogue from 2007–2019:** Kurtas, Sarees and other ethnic wear are common; Western shops will see a different mix.
-- **No people in photos:** the tool won't be tested on lifestyle or model shots.
+- **Few lifestyle shots:** some clothing photos show a model on a white background, but there are no lifestyle or street scenes, so the tool is not tested on those.
 
 ## Decisions (PM, Nov 28, 2026)
 1. **Category** for the ≥ 90% target = `articleType` for the **70 types with ≥ 50 products** (97.5% of products); the rest become "Other" (71 classes in all).
