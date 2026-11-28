@@ -1,6 +1,8 @@
-# App (P4-08) and hosted demo (P4-09)
+# App (P4-08) as hosted on Streamlit Community Cloud (P4-09). Linux, Python 3.12.
+# CPU-only PyTorch: the default Linux wheel pulls in several GB of GPU libraries a free CPU host can't use.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
 streamlit>=1.40
-torch>=2.4
 transformers>=4.45
 numpy>=1.26
 pandas>=2.2

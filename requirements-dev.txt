@@ -1,5 +1,10 @@
-# Laptop only: data, evals, tests
--r requirements.txt
+# Laptop (macOS): app + data, evals, tests. macOS PyTorch wheels are CPU/MPS already, so no special index.
+streamlit>=1.40
+torch>=2.4
+transformers>=4.45
+numpy>=1.26
+pandas>=2.2
+pillow>=10.0
 kaggle
 six
 scikit-learn>=1.5

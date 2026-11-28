@@ -31,18 +31,21 @@ class Result:
 class Tagger:
     def __init__(self, device: str = "cpu"):
         import torch
-        from transformers import CLIPModel, CLIPProcessor
+        from transformers import CLIPImageProcessor, CLIPVisionModelWithProjection
+        from transformers.utils import logging as hf_logging
+        hf_logging.set_verbosity_error()   # loading only the image half skips the text weights: expected, not an error
         self.torch, self.device = torch, device
-        self.model = CLIPModel.from_pretrained(CLIP).to(device).eval()
-        self.proc = CLIPProcessor.from_pretrained(CLIP)
+        # Only CLIP's image half: same image embedding as CLIPModel.get_image_features, about half the memory
+        # (matters on free hosting with ~1–2.7 GB RAM).
+        self.model = CLIPVisionModelWithProjection.from_pretrained(CLIP).to(device).eval()
+        self.proc = CLIPImageProcessor.from_pretrained(CLIP)
         self.W = np.load(MODELS / "linear_probe.npz")
         self.thresholds = json.loads((MODELS / "review_thresholds.json").read_text())["thresholds"]
 
     def embed(self, img: Image.Image) -> np.ndarray:
         with self.torch.no_grad():
             px = self.proc(images=img.convert("RGB"), return_tensors="pt")["pixel_values"].to(self.device)
-            f = self.model.get_image_features(pixel_values=px)
-            f = getattr(f, "pooler_output", f)
+            f = self.model(pixel_values=px).image_embeds
             f = f / f.norm(dim=-1, keepdim=True)
         return f.float().cpu().numpy()[0]
 
